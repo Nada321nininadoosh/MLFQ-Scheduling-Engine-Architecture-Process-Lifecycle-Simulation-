@@ -1,0 +1,5 @@
+[
+  {"time": 4,  "type": "INTERRUPT", "duration": 1, "note": "timer"},
+  {"time": 11, "type": "INTERRUPT", "duration": 2, "note": "keyboard"},
+  {"time": 17, "type": "INTERRUPT", "duration": 1, "note": "network card"}
+]
